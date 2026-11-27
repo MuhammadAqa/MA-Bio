@@ -14,7 +14,7 @@ export default function Projects() {
             src={"/YT.jfif"}
             alt="YouTube.com"
             width={350}
-            height={10}
+            height={200}
             className="cursor-pointer"
           />
           <Link
