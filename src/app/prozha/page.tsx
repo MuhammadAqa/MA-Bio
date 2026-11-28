@@ -15,6 +15,7 @@ export default function Projects() {
             alt="YouTube.com"
             width={350}
             height={200}
+              unoptimized
             className="cursor-pointer"
           />
           <Link
@@ -54,6 +55,7 @@ export default function Projects() {
             alt="Telegram.com"
             width={350}
             height={10}
+              unoptimized
             className="cursor-pointer "
           />
           <Link
