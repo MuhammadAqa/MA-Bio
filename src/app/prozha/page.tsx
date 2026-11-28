@@ -11,7 +11,7 @@ export default function Projects() {
       <div className="flex flex-col justify-center items-center gap-70 mt-20 w-full min-h-screen ">
         <div className="border-2 p-5 w-100 h-57 rounded-3xl border-gray-300/40 hover:border-2 hover:border-purple-600/40">
           <Image
-            src={"/YT.jfif"}
+            src={"/YT.jpg"}
             alt="YouTube.com"
             width={350}
             height={200}
@@ -51,7 +51,7 @@ export default function Projects() {
         </div>
         <div className="border-2 p-5 w-100 h-57 rounded-3xl border-gray-300/40 hover:border-2 hover:border-purple-600/40">
           <Image
-            src={"/Tel.jfif"}
+            src={"/Tel.jpg"}
             alt="Telegram.com"
             width={350}
             height={10}
