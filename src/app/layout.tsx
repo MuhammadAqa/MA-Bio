@@ -6,7 +6,7 @@ export const metadata = {
   title: "MAqa.ma",
   description: "Welcome to Mohammad Aqa introductory website!",
    verification: {
-    google: "PASTE_YOUR_ACTUAL_CODE_HERE",
+    google: "<meta name="google-site-verification" content="IBkcFDJFUG__VNkDdTOcraMg56ZWr50-FDcnxBwaykM" />",
   },
 };
 
