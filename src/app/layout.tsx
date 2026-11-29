@@ -3,7 +3,7 @@ import "./globals.css";
 
 
 export const metadata = {
-  title: "MAqa.ma",
+  title: "Mohammad Aqa | Personal Profile",
   description: "Welcome to Mohammad Aqa introductory website!",
    verification: {
     google: "IBkcFDJFUG__VNkDdTOcraMg56ZWr50-FDcnxBwaykM",
