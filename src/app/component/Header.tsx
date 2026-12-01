@@ -14,7 +14,7 @@ const manavigation = [
 export default function Header() {
   const path = usePathname();
   return (
-    <div className="sm:p-5, p-10 flex items-center justify-between sticky top-0 z-50 bg-white/50 sm:p-5">
+    <div className="sm:p-5, p-10 flex items-center justify-between sticky top-0 z-50 bg-white/80 sm:p-5">
       <div className="">
         <Image
           src={"/purl.png"}
