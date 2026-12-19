@@ -4,19 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BsFacebook, BsInstagram, BsYoutube } from "react-icons/bs";
-import Typewriter from "typewriter-effect"
 
 export default function Page() {
   const router = useRouter();
   return (
-    <div className=""><Typewriter 
-                options={{
-                  strings: ["MAqa.ma"],
-                  autoStart: true,
-                  loop: true
-                }}
-                className="text-gray-400 -rotate-30 ml-10 fixed"
-                />
+    <div className="">
       <div className="grid sm:grid-cols-2 grid-cols-1 w-fit mx-auto pt-10 gap-20">
         <div className="pt-10">
           <div className="relative">

@@ -21,7 +21,8 @@ export default function Header() {
     setmenu(!menu)
   }
   return (
-    <div className="sm:p-5, p-10 flex items-center justify-between sticky top-0 z-50 bg-white/50 sm:p-5">
+   <div className="">
+     <div className="sm:p-5, p-10 flex items-center justify-between sticky top-0 z-50 bg-white/50 sm:p-5">
       <div className="">
        <Link href={"/"}>
         <Image
@@ -62,8 +63,9 @@ export default function Header() {
           {menu ? <X size={20} /> : <Menu size={20} />}
         </button>
       </div>
-      {menu && (
-        <div className="hidden md:flex sm:gap-20 font-bold text-gray-400 items-center">
+    </div>
+          {menu && (
+        <div className="sm:flex sm:gap-20 font-bold text-gray-400 items-center flex flex-col gap-5">
         {manavigation.map((ctrl) => (
           <div className="" key={ctrl.id}>
             <Link
@@ -80,6 +82,6 @@ export default function Header() {
         ))}
       </div>
       )}
-    </div>
+   </div>
   );
 }

@@ -1,4 +1,5 @@
 import Header from "./component/Header";
+import Writer from "./component/typewriter";
 import "./globals.css";
 
 
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         <div>
           <Header />
+          <Writer/>
           {children}
         </div>
       </body>

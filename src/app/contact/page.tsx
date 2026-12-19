@@ -10,7 +10,7 @@ import { MdEmail } from "react-icons/md";
 export default function Contact() {
   return (
     <div>
-      <div className="mx-auto test-bg sm:w-200 w-100 h-125 rounded-3xl">
+      <div className="mx-auto test-bg sm:w-200 w-100 h-125 rounded-3xl sm:mt-0 mt-20">
         <motion.div
         initial={{y: 30, opacity: 0}}
         animate={{y: 0, opacity: 1}}
