@@ -14,11 +14,11 @@ export default function About() {
   }
   return (
     <div>
-      <h1 className="text-center text-2xl sm:text-5xl font-extrabold sm:font-semibold pt-10 text-shadow-blue-600 text-shadow-2xs text-inherit">
+      <h1 className="text-center sm:text-5xl font-extrabold sm:font-semibold pt-10 text-shadow-blue-600 text-shadow-2xs text-inherit">
         ABOUT MOHAMMAD AQA
       </h1>
       <div className="flex items-center justify-center pt-10">
-        <div className="p-10 border-2 border-gray-300 rounded-4xl sm:w-250 w-100 h-auto flex flex-col gap-2">
+        <div className="p-10 border-2 border-gray-300 rounded-4xl sm:w-250 w-90 h-auto flex flex-col gap-2">
           <details className="text-gray-400">
             <summary className="">
               <span className="font-semibold hover:text-gray-300 hover:cursor-pointer">

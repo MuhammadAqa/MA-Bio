@@ -31,7 +31,7 @@ export default function Header() {
           alt="MA.com logo"
           width={150}
           height={19}
-          className="sm:w-30 w-25"
+          className="sm:w-30 max-w-25"
         />
        </Link>
       </div>
@@ -55,7 +55,7 @@ export default function Header() {
         <Link
           href={"/"}
         >
-          <button className="bg-purple-600 sm:flex items-center justify-center hidden sm:w-60 w-50 h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-purple-600 hover:shadow hover:text-black active:bg-purple-500 active:text-white">
+          <button className="bg-purple-600 sm:flex items-center justify-center hidden w-60  h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-purple-600 hover:shadow hover:text-black active:bg-purple-500 active:text-white">
             Message Mohammad Aqa
           </button>
         </Link>

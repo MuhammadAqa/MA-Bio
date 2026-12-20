@@ -15,7 +15,7 @@ export default function Page() {
             <p className="font-extralight text-gray-300 font-chalky sm:text-left text-center">
               MA / Mohammad Aqa
             </p>
-            <h1 className="sm:text-5xl text-4xl font-semibold leading-13 font-chalky absolute top-10 sm:text-left text-center sm:left-0 left-17">
+            <h1 className="sm:text-5xl text-4xl font-semibold leading-13 font-chalky absolute top-10 sm:text-left text-center sm:left-0 left-8">
               Hi, I am MA
               <br />
               the owner of 
@@ -30,16 +30,16 @@ export default function Page() {
               abilities with an introductory website.
             </p>
           </div>
-          <div className="flex absolute sm:top-140 top-150 gap-10">
+          <div className="flex absolute sm:left-40 left-20 sm:top-140 top-150 gap-10">
             <button
               onClick={() => router.push("/about")}
-              className="bg-pink-600 w-40 h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-pink-600 hover:shadow hover:text-black active:bg-pink-400 active:text-white"
+              className="bg-pink-600 sm:w-40 w-35 h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-pink-600 hover:shadow hover:text-black active:bg-pink-400 active:text-white"
             >
               More about me
             </button>
             <button
               onClick={() => router.push("/prozha")}
-              className="bg-pink-600 w-40 h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-pink-600 hover:shadow hover:text-black active:bg-pink-400 active:text-white"
+              className="bg-pink-600 sm:w-40 w-35 h-12 rounded-full text-white hover:cursor-pointer hover:bg-transparent hover:shadow-pink-600 hover:shadow hover:text-black active:bg-pink-400 active:text-white"
             >
               Visit my work
             </button>
@@ -52,9 +52,9 @@ export default function Page() {
             width={350}
             height={10}
             alt="MA"
-            className="sm:w-112.5 w-90 sm:h-125 h-100 shadow-2xl shadow-purple-600 relative rounded-3xl sm:mt-0 mt-100"
+            className="sm:w-115 w-70 sm:h-125 h-80 shadow-2xl shadow-purple-600 relative rounded-3xl sm:mt-0 mt-100"
           />{" "}
-          <div className="absolute left-30 sm:left-150 -top-10, top-250 sm:top-120 bg-pink-600/30 w-60 h-60 rounded-sm items-center justify-center flex flex-col gap-5">
+          <div className="absolute mx-auto sm:left-150 -top-10, top-230 sm:top-120 bg-pink-600/30 w-70 h-60 rounded-sm items-center justify-center flex flex-col gap-5">
             <h1 className="text-white text-center font-bold">
               No <span className="text-2xl">D</span>ream
               <br /> ⇓
@@ -73,7 +73,7 @@ export default function Page() {
       <h1 className="sm:text-4xl text-sm font-bold pt-60 text-center">
         What does <span className="text-red-600">Education</span> mean for Me?
       </h1>
-      <p className="text-center sm:text-[15px] text-[12px] pt-10 leading-7 font-semibold">
+      <p className="text-center sm:text-[15px] text-[12px] pt-10 leading-7 font-semibold sm:w-310 w-95 sm:ml-0 ml-15 box-border">
         I, like any other person, have dreams that I want to achieve them,
         <br />
         and I have understood that they are not achievable
@@ -83,9 +83,9 @@ export default function Page() {
         <br />
         to achieve my dreams.
       </p>
-      <div className="grid sm:grid-cols-2 grid-cols-1 mt-5 mx-auto w-fit sm:gap-15 gap-5">
+      <div className="grid sm:grid-cols-2 grid-cols-1 mt-5 mx-auto w-fit sm:gap-10 gap-5">
         <div className="">
-          <h1 className="text-center leading-7 text-[12px] sm:text-[15px] font-semibold">
+          <h1 className="text-center leading-7 text-[12px] sm:text-[15px] font-semibold sm:w-140 w-90 sm:ml-0 ml-8 box-border">
             <span className="text-red-500">For me,</span> education is beyond
             learning, Reading books, teaching and so on.
             <br />
@@ -97,7 +97,7 @@ export default function Page() {
           </h1>
         </div>
         <div className="">
-          <h1 className="text-center leading-7 text-[12px] sm:text-[15px] font-semibold">
+          <h1 className="text-center leading-7 text-[12px] sm:text-[15px] font-semibold sm:w-130 w-90 sm:ml-0 ml-8 box-border">
             It does not matter what you want to do, use education as a force to
             do it
             <br /> even better and enjoyable. Education is a very attractive
@@ -115,7 +115,7 @@ export default function Page() {
         <span className="text-red-500">teenager!</span>
       </h1>
       <div className="flex items-center justify-center mt-5">
-        <div className="p-5 sm:p-0 border-2 rounded-4xl sm:w-250 w-100 h-60 border-gray-400/25 flex items-center justify-center hover:border-2 hover:border-purple-600 hover:shadow hover:shadow-purple-600  text-gray-400 hover:text-black">
+        <div className="p-5 sm:p-0 border-2 rounded-4xl sm:w-250 w-100 sm:h-60 h-80 border-gray-400/25 flex items-center justify-center hover:border-2 hover:border-purple-600 hover:shadow hover:shadow-purple-600  text-gray-400 hover:text-black">
           <p className="text-center text-[12px] sm:text-[15px]">
             World has been designed to live in with peace and love. World is a
             beautiful place to live
